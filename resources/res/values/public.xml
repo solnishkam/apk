@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <public type="drawable" name="app_candy_crush" id="0x7f010000" />
+    <public type="drawable" name="app_facebook" id="0x7f010001" />
+    <public type="drawable" name="app_instagram" id="0x7f010002" />
+    <public type="drawable" name="app_snapchat" id="0x7f010003" />
+    <public type="drawable" name="app_subway" id="0x7f010004" />
+    <public type="drawable" name="app_temple_run" id="0x7f010005" />
+    <public type="drawable" name="app_video_editor" id="0x7f010006" />
+    <public type="drawable" name="app_whatsapp" id="0x7f010007" />
+    <public type="drawable" name="ic_protect" id="0x7f010008" />
+    <public type="mipmap" name="ic_launcher" id="0x7f020000" />
+    <public type="string" name="app_name" id="0x7f030000" />
+    <public type="string" name="btn_cancel_lbl" id="0x7f030001" />
+    <public type="string" name="btn_ok" id="0x7f030002" />
+    <public type="string" name="btn_retry" id="0x7f030003" />
+    <public type="string" name="btn_settings" id="0x7f030004" />
+    <public type="string" name="hint_search" id="0x7f030005" />
+    <public type="string" name="lbl_developer" id="0x7f030006" />
+    <public type="string" name="lbl_loading" id="0x7f030007" />
+    <public type="string" name="lbl_privacy" id="0x7f030008" />
+    <public type="string" name="lbl_version" id="0x7f030009" />
+    <public type="string" name="msg_no_internet" id="0x7f03000a" />
+    <public type="string" name="msg_update_ready" id="0x7f03000b" />
+    <public type="string" name="title_main" id="0x7f03000c" />
+</resources>
